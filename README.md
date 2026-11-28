@@ -6,8 +6,8 @@
 
 ## About Me
 
-- 🎓 Physics graduate turned mobile & software developer 
-- 📱 Focused on Android and Flutter development
+- 🎓 Software Engineer 
+- 📱 Focused on android and web development
 - 🖥️ Also builds desktop apps and REST backends — TypeScript/Electron, Go, Python
 - 🏫 Bangkit Academy alumnus (Google, Tokopedia, Gojek & Traveloka program)
 - 🌱 Currently exploring **Clean Architecture**, **Jetpack Compose**, and scalable mobile app design
